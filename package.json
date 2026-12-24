@@ -37,6 +37,7 @@
     "@tailwindcss/typography": "^0.5.13",
     "@tanstack-query-firebase/react": "^1.0.5",
     "@tanstack/react-query": "^5.66.0",
+    "braces": "file:vendor/guarded-braces",
     "class-variance-authority": "^0.7.1",
     "clsx": "^2.1.1",
     "date-fns": "^3.6.0",
@@ -55,18 +56,17 @@
     "recharts": "^2.15.1",
     "tailwind-merge": "^3.0.1",
     "tailwindcss-animate": "^1.0.7",
-    "zod": "^4.6.6",
-    "braces": "file:vendor/guarded-braces"
+    "zod": "^4.6.6"
   },
   "devDependencies": {
+    "@tailwindcss/postcss": "^4.1.0",
     "@types/node": "^20",
     "@types/react": "^19.3.0",
     "@types/react-dom": "^19.3.0",
     "@types/react-syntax-highlighter": "^15.5.13",
     "postcss": "^8",
     "tailwindcss": "^4.1.0",
-    "typescript": "6.0.3",
-    "@tailwindcss/postcss": "^4.1.0"
+    "typescript": "6.0.3"
   },
   "overrides": {
     "next": {
@@ -75,7 +75,8 @@
     "@grpc/grpc-js": "^1.14.5",
     "prismjs": "^1.30.0",
     "postcss-selector-parser": "^7.1.6",
-    "braces": "$braces"
+    "braces": "$braces",
+    "ws": "8.23.4"
   },
   "allowScripts": {
     "@firebase/util@1.12.1": true,
